@@ -1,3 +1,5 @@
+
+
 ![Vault Header](vault-header.jpg)
 
 # Research Vault
@@ -43,7 +45,7 @@ Make sure you save this in a location you can remember! For me, I have this loca
 ## Git Installation
 [(Back to top)](#table-of-contents)
 
-From here, you should make sure you have Git installed as this is how you will connect Github to your Obsidian Vault. If not, visit https://git-scm.com/download/win for your specifc OS.
+From here, you should make sure you have Git installed as this is how you will connect Github to your Obsidian Vault. If not, visit https://git-scm.com/download/win for your specific OS.
 
 When installing, you will have the option to adjust your PATH environment which allows for other sources to access Git. Click "Git from the command line and from 3rd-party software" so that your Vault can have access to this software.
 
